@@ -1,3 +1,5 @@
 -Artificial Intelligence_Christopher Simpson-
 
 Artificial Intelligence is quickly becoming the hottest field in tech these days. It seems like you can't go a day without hearing about artificial intelligence at least a few times in the media or at work. Machines thinking like, or even better than humans has long been the stuff of science fiction. These days however we are finally seeing the beginnings of computer intelligences that are capable of fooling some humans into thinking that they are human themselves. We are on the cusp of breaking into "General Artificial Intelligence" soon where computers will truly learn and think like humans do and at that point things will turn a corner in computer science. Once we have computers that are sentient we will have to tackle new challenges surrounding ethics and morality, and life on Earth will change forever as far as technology is concerned.
+
+[Return to Main](https://github.com/Johanna206/Assignment3TeamWiki/wiki)
